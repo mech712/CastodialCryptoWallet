@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CastodialCryptoWallet.Domain", "CastodialCryptoWallet.Domain\CastodialCryptoWallet.Domain.csproj", "{8C175AED-961E-479A-A24B-8C6E5B65FE92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CastodialCryptoWallet.Application", "CastodialCryptoWallet.Application\CastodialCryptoWallet.Application.csproj", "{DE8B2607-D90A-4201-8418-0C748FC503BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CastodialCryptoWallet.Persistence", "CastodialCryptoWallet.Persistence\CastodialCryptoWallet.Persistence.csproj", "{07794CA2-B08D-45F4-9AE4-38F113F15747}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CastodialCryptoWallet.Api", "CastodialCryptoWallet.Api\CastodialCryptoWallet.Api.csproj", "{6BB6933B-2DCB-413D-822D-5767AE5A62EE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{07794CA2-B08D-45F4-9AE4-38F113F15747} = {07794CA2-B08D-45F4-9AE4-38F113F15747}
+		{8C175AED-961E-479A-A24B-8C6E5B65FE92} = {8C175AED-961E-479A-A24B-8C6E5B65FE92}
+		{DE8B2607-D90A-4201-8418-0C748FC503BF} = {DE8B2607-D90A-4201-8418-0C748FC503BF}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{81DDED9D-158B-E303-5F62-77A2896D2A5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C175AED-961E-479A-A24B-8C6E5B65FE92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C175AED-961E-479A-A24B-8C6E5B65FE92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C175AED-961E-479A-A24B-8C6E5B65FE92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C175AED-961E-479A-A24B-8C6E5B65FE92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE8B2607-D90A-4201-8418-0C748FC503BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE8B2607-D90A-4201-8418-0C748FC503BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE8B2607-D90A-4201-8418-0C748FC503BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE8B2607-D90A-4201-8418-0C748FC503BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{07794CA2-B08D-45F4-9AE4-38F113F15747}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07794CA2-B08D-45F4-9AE4-38F113F15747}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07794CA2-B08D-45F4-9AE4-38F113F15747}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07794CA2-B08D-45F4-9AE4-38F113F15747}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6BB6933B-2DCB-413D-822D-5767AE5A62EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BB6933B-2DCB-413D-822D-5767AE5A62EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BB6933B-2DCB-413D-822D-5767AE5A62EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BB6933B-2DCB-413D-822D-5767AE5A62EE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81DDED9D-158B-E303-5F62-77A2896D2A5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DF067AD-A52F-4A79-9C3B-B27B27B32E32}
+	EndGlobalSection
+EndGlobal

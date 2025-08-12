@@ -1,0 +1,35 @@
+@CastodialCryptoWallet.Api_HostAddress = https://localhost:8081
+
+@name createUser
+POST {{CastodialCryptoWallet.Api_HostAddress}}/api/users
+Content-Type: application/json
+
+{
+    "email" : "testuser1@ttt.org"
+}
+
+###
+@userId={{createUser.response.body.$.userId}}
+
+POST {{CastodialCryptoWallet.Api_HostAddress}}/api/users/e4e2431b-a2a9-4578-8316-8c3d29edb3d0/deposit
+Content-Type: application/json
+
+{
+    "amount" : 10.5
+}
+
+###
+
+
+GET {{CastodialCryptoWallet.Api_HostAddress}}/api/users/e4e2431b-a2a9-4578-8316-8c3d29edb3d01/balance
+Content-Type: application/json
+###
+
+
+POST {{CastodialCryptoWallet.Api_HostAddress}}/api/users/e4e2431b-a2a9-4578-8316-8c3d29edb3d0/withdraw
+Content-Type: application/json
+
+{
+    "amount" : 10
+}
+###
